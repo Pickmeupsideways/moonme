@@ -1,0 +1,10 @@
+body{font-family:sans-serif;background:#0b1220;color:#eee;margin:0;padding:0;text-align:center}
+.nav{background:#111;padding:1em;position:sticky;top:0}
+.nav h1{margin:0;font-size:20px}
+.nav a{color:#ccc;margin:0 10px;text-decoration:none}
+.hero{padding:2em}
+.btn{display:inline-block;margin:0.5em;padding:0.7em 1.2em;background:#fff;color:#000;border-radius:8px;text-decoration:none;cursor:pointer}
+.muted{color:#aaa;font-size:14px}
+.ink{color:#a5b4fc}.ink2{color:#c7d2fe}
+section{padding:2em}
+.footer{background:#111;padding:1em;margin-top:2em}
